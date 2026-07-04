@@ -58,7 +58,7 @@ AI** (any major LLM provider — or none at all), and ships **fully bilingual
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url> reqsolve
+git clone https://github.com/perfa01/ReqSolve reqsolve
 cd reqsolve
 ```
 
