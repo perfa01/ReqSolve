@@ -1,0 +1,1 @@
+ALTER TABLE "knowledge_entries" ADD COLUMN "category" text DEFAULT 'General' NOT NULL;

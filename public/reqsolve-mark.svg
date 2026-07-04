@@ -1,0 +1,6 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ReqSolve">
+  <rect width="32" height="32" rx="8" fill="#1f8376"></rect>
+  <rect x="9" y="9.5" width="14" height="3" rx="1.5" fill="#cdeae5"></rect>
+  <rect x="9" y="15" width="9" height="3" rx="1.5" fill="#a1d8cf"></rect>
+  <path d="M10.5 22.3 L13.2 25 L19.5 18" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>

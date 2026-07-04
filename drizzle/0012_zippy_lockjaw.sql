@@ -1,0 +1,1 @@
+ALTER TABLE "knowledge_entries" ADD COLUMN "approved" boolean DEFAULT true NOT NULL;

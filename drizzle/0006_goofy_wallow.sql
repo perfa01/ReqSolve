@@ -1,0 +1,1 @@
+ALTER TABLE "attachments" ADD COLUMN "uploaded_by" text;
