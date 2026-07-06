@@ -7,6 +7,12 @@ that keeps **your data on your infrastructure**, lets you **bring your own
 AI** (any major LLM provider — or none at all), and ships **fully bilingual
 (English + German)**, UI and documentation included.
 
+<img width="453" height="662" alt="image" src="https://github.com/user-attachments/assets/7e6db258-50a5-443e-bd93-f2ef2d991262" />
+<img width="1911" height="865" alt="image" src="https://github.com/user-attachments/assets/1d20d1f6-1927-442e-be23-37b9968f40f0" />
+<img width="738" height="499" alt="image" src="https://github.com/user-attachments/assets/4af37e43-17ae-43ff-9816-80385d8584de" />
+
+
+
 ## Key features
 
 - **Tickets & formal requests ("Anträge")** — queues with filters and saved
